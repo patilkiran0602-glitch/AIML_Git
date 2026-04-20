@@ -1,0 +1,32 @@
+RAG_Project
+│
+├── data.txt
+├── chroma_db/
+│
+├── load_documents.py
+├── chunk_documents.py
+├── create_embeddings.py
+├── vector_store.py
+├── retriever.py
+├── rag_pipeline.py
+│
+└── requirements.txt
+
+Instruction:
+1. Please follow above folder structure and complete RAG Project
+2. Used any open source LLM (Recommended Ollama and Model = phi3:mini)
+3. For data.txt used your own content any domain related like Finance, Health Care or Manufacturing
+
+
+17th march task
+
+Complex RAG Project:
+1. Prapare Large Text Data set for RAG
+2. During RAG Project Developemnet Please Proper Documentation.
+3. Dacumentation should be contain:
+- Project Flow
+- Each project step
+- What are library and functions you are using in project and why you are using those
+
+
+This docuement helps you for interview preparation.
